@@ -54,5 +54,3 @@ This landing page demonstrates:
 - Ability to translate **marketing requirements** into a flexible, branded design.
 
 ---
-
-📅 **Deadline Compliance**: Completed before **24 September 2025** per assignment brief.
